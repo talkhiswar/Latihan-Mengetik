@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latihan Mengetik Talkhis</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Latihan mengetik</p>
+    <h1>Semangat, Talkhis!</h1>
+    <p class="intro">Latihan sedikit demi sedikit. Ketik kalimat sampai selesai, lalu lihat kecepatan dan ketepatanmu.</p>
+
+    <div class="controls">
+      <label for="level">Pilih kalimat
+        <select id="level">
+          <option value="Talkhis sebagai sang juara 1 web junior nasional.">Kalimat juara</option>
+          <option value="Saya berlatih membuat web setiap hari.">Pemanasan</option>
+          <option value="Tekun berlatih, percaya diri, dan terus mencoba.">Tantangan</option>
+        </select>
+      </label>
+      <button id="start" type="button">Mulai latihan</button>
+      <button id="reset" type="button" disabled>Ulangi</button>
+    </div>
+
+    <section class="stats" aria-label="Hasil latihan">
+      <div class="stat"><span>Waktu</span><strong id="time">00:00</strong></div>
+      <div class="stat"><span>Kecepatan</span><strong id="speed">0 KPM</strong></div>
+      <div class="stat"><span>Ketepatan</span><strong id="accuracy">100%</strong></div>
+    </section>
+
+    <div id="target" class="target" aria-label="Kalimat yang harus diketik"></div>
+    <input id="typing" class="typing-input" type="text" autocomplete="off" autocapitalize="off"
+      spellcheck="false" placeholder="Tekan Mulai latihan, lalu ketik kalimat di atas..." disabled>
+    <p id="message" class="message" role="status" aria-live="polite">Pilih kalimat, lalu tekan “Mulai latihan”.</p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
